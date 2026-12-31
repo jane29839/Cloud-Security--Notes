@@ -14,3 +14,7 @@ What I did today
 - Created my GitHub account
 - Made my first repo
 - Made my first commit
+- 
+This week
+- Create an AWS free account
+- Learn what IAM is
